@@ -1,0 +1,52 @@
+{
+  "clusters": [
+    {
+      "cluster": "核心排行与导航",
+      "primaryIntent": "商业对比与排行榜单",
+      "targetUrl": "/rankings/",
+      "keywords": ["机场推荐", "机场排行", "机场排名", "机场排行榜", "机场评测", "机场导航", "靠谱机场", "稳定机场", "科学上网", "梯子推荐"]
+    },
+    {
+      "cluster": "价格与性价比决策",
+      "primaryIntent": "低预算与月付筛选",
+      "targetUrl": "/rankings/budget",
+      "keywords": ["便宜机场", "低价机场", "性价比机场", "月付机场", "备用机场", "8元机场", "7元机场", "机场优惠码", "机场价格对比"]
+    },
+    {
+      "cluster": "IEPL/IPLC 专线排行",
+      "primaryIntent": "专线传输架构筛选",
+      "targetUrl": "/rankings/dedicated-lines",
+      "keywords": ["IEPL机场", "IPLC机场", "专线机场", "内网专线机场", "低延迟机场", "高速机场"]
+    },
+    {
+      "cluster": "主推品牌万字深度评测",
+      "primaryIntent": "品牌词搜索与注册转化",
+      "targetUrl": "/brands/shandianshu",
+      "keywords": ["闪电鼠", "闪电鼠机场", "闪电鼠评测", "闪电鼠官网", "闪电鼠优惠码", "sd88", "闪电鼠怎么样"]
+    },
+    {
+      "cluster": "品牌横向对比工具",
+      "primaryIntent": "多品牌参数决策",
+      "targetUrl": "/tools/compare",
+      "keywords": ["机场对比", "闪电鼠 vs 大佬云", "闪电鼠 vs 榴莲云", "神行加速 vs 云界线", "机场平替"]
+    },
+    {
+      "cluster": "AI 与流媒体场景专题",
+      "primaryIntent": "场景化网络选型",
+      "targetUrl": "/scenarios/ai-tools",
+      "keywords": ["ChatGPT机场", "Claude机场", "Gemini机场", "AI办公网络", "Netflix机场", "YouTube加速", "TikTok网络"]
+    },
+    {
+      "cluster": "技术协议与客户端百科",
+      "primaryIntent": "信息型与教程流量",
+      "targetUrl": "/wiki/clients",
+      "keywords": ["VLESS", "Clash Verge Rev", "Mihomo", "v2rayN", "Shadowrocket", "sing-box", "TUN模式", "机场使用教程", "订阅失败"]
+    },
+    {
+      "cluster": "风控避坑与 GEO 问答",
+      "primaryIntent": "风险评估与 AI 引用",
+      "targetUrl": "/lab/risk-guide",
+      "keywords": ["机场跑路", "机场跑路预警", "机场避坑", "机场安全性", "月付防跑路", "机场与VPN区别"]
+    }
+  ]
+}

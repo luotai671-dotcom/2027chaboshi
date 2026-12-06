@@ -1,0 +1,84 @@
+{
+  "clients": [
+    {
+      "id": "clash-verge-rev",
+      "name": "Clash Verge Rev",
+      "platforms": ["Windows", "macOS", "Linux"],
+      "core": "Mihomo (Clash Meta)",
+      "supportsVless": true,
+      "tunSupport": true,
+      "recommendedFor": "桌面端主力首选",
+      "notes": "基于 Rust (Tauri) + Mihomo 内核，原生支持 VLESS、Reality、TUN 虚拟网卡与现代分流规则，是桌面端最推荐的客户端。"
+    },
+    {
+      "id": "flclash",
+      "name": "FlClash",
+      "platforms": ["Windows", "macOS", "Linux", "Android"],
+      "core": "Mihomo (Clash Meta)",
+      "supportsVless": true,
+      "tunSupport": true,
+      "recommendedFor": "跨平台轻量体验",
+      "notes": "Flutter 构建的多端统一客户端，界面简洁，内置 Mihomo 内核，支持 VLESS 订阅导入。"
+    },
+    {
+      "id": "v2rayn",
+      "name": "v2rayN",
+      "platforms": ["Windows", "Linux", "macOS"],
+      "core": "Xray-core / sing-box / Mihomo",
+      "supportsVless": true,
+      "tunSupport": true,
+      "recommendedFor": "Windows 进阶/原生 VLESS 调试",
+      "notes": "老牌 Windows 核心客户端，原生支持 Xray-core 与 VLESS 协议，适合需要精细控制路由与多内核切换的用户。"
+    },
+    {
+      "id": "v2rayng",
+      "name": "v2rayNG",
+      "platforms": ["Android"],
+      "core": "Xray-core",
+      "supportsVless": true,
+      "tunSupport": true,
+      "recommendedFor": "Android 原生轻量首选",
+      "notes": "Android 平台最经典的 Xray/VLESS 客户端，后台省电稳定，支持常规订阅导入与分应用代理。"
+    },
+    {
+      "id": "shadowrocket",
+      "name": "Shadowrocket (小火箭)",
+      "platforms": ["iOS", "iPadOS", "macOS (Apple Silicon)"],
+      "core": "自研多协议内核",
+      "supportsVless": true,
+      "tunSupport": true,
+      "recommendedFor": "iOS 端标准推荐",
+      "notes": "iOS 生态普及率最高的代理工具，完整支持 VLESS、Trojan、SS 及 Clash 订阅转换配置（需美区等非国区 Apple ID 购买）。"
+    },
+    {
+      "id": "stash",
+      "name": "Stash",
+      "platforms": ["iOS", "iPadOS", "macOS"],
+      "core": "Clash 兼容内核",
+      "supportsVless": true,
+      "tunSupport": true,
+      "recommendedFor": "iOS 规则分流进阶用户",
+      "notes": "面向 Apple 生态的 Clash 规则兼容客户端，支持 VLESS 与复杂策略组，适合桌面与移动端共用同一套 Clash 规则逻辑。"
+    },
+    {
+      "id": "sing-box",
+      "name": "sing-box",
+      "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"],
+      "core": "sing-box",
+      "supportsVless": true,
+      "tunSupport": true,
+      "recommendedFor": "全平台统一新一代内核",
+      "notes": "高性能通用代理平台，原生支持 VLESS、Hysteria 2 与现代 TUN 路由，性能开销极低。"
+    },
+    {
+      "id": "karing",
+      "name": "Karing",
+      "platforms": ["Windows", "macOS", "Android", "iOS"],
+      "core": "sing-box",
+      "supportsVless": true,
+      "tunSupport": true,
+      "recommendedFor": "全平台新手友好",
+      "notes": "基于 sing-box 内核的跨平台客户端，界面直观，兼容 Clash 与 V2Ray 订阅格式，支持 VLESS。"
+    }
+  ]
+}

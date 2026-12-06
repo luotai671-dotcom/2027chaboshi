@@ -1,0 +1,18 @@
+{
+  "name": "vpnfree-biz-jichang-chaboshi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "机场查博士 (vpnfree.biz) - 数据实证型机场评测与决策实验室",
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs && pagefind --site docs/.vitepress/dist --output-subdir pagefind",
+    "docs:preview": "vitepress preview docs",
+    "indexnow:push": "node scripts/indexnow-push.mjs",
+    "docs:deploy": "vitepress build docs && node scripts/indexnow-push.mjs"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0",
+    "vitepress": "^1.6.3"
+  }
+}
